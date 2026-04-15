@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://taskfile.dev
+version: '3'
+
+vars:
+  PROJECT_NAME: "M-Core"
+  COMPANY: "M-Core-Engineering"
